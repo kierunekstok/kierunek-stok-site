@@ -1,0 +1,593 @@
+{
+  "generatedAt": "2026-04-10T12:35:16.862Z",
+  "history": {
+    "czarna-gora-resort": [
+      {
+        "at": "2026-04-10T12:01:41.167Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!",
+            "next": "Ośrodek Narciarski Czarna Góra to blisko 60 ha białego szaleństwa! Trasy zjazdowe obejmują północno-wschodnie stoki Czarnej Góry (1 205 m.n.p.m.) i Żmijowca (1 153 m.n.p.m.). Każdy znajdzie tu coś dla siebie. Odkryj"
+          },
+          {
+            "field": "lifts",
+            "previous": "Zadzwoń lub wybierz wypożyczalnię Zadzwoń +48 533 542 384 lub Sprawdź trasę do jednej z wypożyczalni: Wypożyczalnia przy Efce Wypożyczalnia Czarna Perła Wypożyczalnia przy Luxtorpedzie Trasy narciarskie na Czarnej Górze Ośrodek Narciarski Czarna Góra to blisko 60 ha białego szaleństwa!",
+            "next": "Ośrodek Narciarski Czarna Góra to blisko 60 ha białego szaleństwa! Trasy zjazdowe obejmują północno-wschodnie stoki Czarnej Góry (1 205 m.n.p.m.) i Żmijowca (1 153 m.n.p.m.). Każdy znajdzie tu coś dla siebie. Odkryj"
+          },
+          {
+            "field": "parking",
+            "previous": "Przy Efce Wypożyczalnia tuż przy parkingu Czarna Perła, zaraz przy wjeździe.",
+            "next": "Wypożyczalnia tuż przy parkingu Czarna Perła, zaraz przy wjeździe. Blisko kolei Efka. Największa z dostępnych na terenie ośrodka, w budynku znajduje się również serwis sprzętu."
+          },
+          {
+            "field": "gastronomy",
+            "previous": "Zadzwoń lub wybierz wypożyczalnię Zadzwoń +48 533 542 384 lub Sprawdź trasę do jednej z wypożyczalni: Wypożyczalnia przy Efce Wypożyczalnia Czarna Perła Wypożyczalnia przy Luxtorpedzie Gastronomia Restauracja Panorama Restauracja Panorama, zlokalizowana w Panorama ski, bike, spa & restaurant, swoją nazwę zawdzięcza wielkim przeszkleniom, zza których rozpościera się piękny widok na górski krajobraz.",
+            "next": "Restauracja Panorama, zlokalizowana w Panorama ski, bike, spa & restaurant, swoją nazwę zawdzięcza wielkim przeszkleniom, zza których rozpościera się piękny widok na górski krajobraz. Przy ładnej pogodzie warto wyjść na ogromny taras, z którego jeszcze lepiej..."
+          },
+          {
+            "field": "skiSchool",
+            "previous": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!",
+            "next": "Szkolenia indywidualne prowadzone są zarówno w trakcie jazd dziennych, jak i nocnych – od 9:00 do 20:00. Czas trwania zajęć jest dowolny – począwszy od półgodzinnego przypomnienia aż po całodzienne zajęcia. Największą zaletą tego sposobu..."
+          },
+          {
+            "field": "rental",
+            "previous": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!",
+            "next": "Czarna Góra Resort • 3 lokalizacje Wypożyczalnie nart i snowboardu Wybierz najbliższą wypożyczalnię, dobierz sprzęt i ruszaj na stok. Szybka obsługa, serwis na miejscu i jasny cennik. Chcesz wypożyczyć sprzęt? Wybierz lokalizację"
+          },
+          {
+            "field": "familyAttractions",
+            "previous": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!",
+            "next": "Twoje dziecko uwielbia zimę i chciałbyś, żeby jak najszybciej poznało radość, jaką dają zimowe sporty? Zapisz je na lekcje w Szkole Narciarskiej Czarna Góra. Naukę rozpoczynamy z dziećmi już w wieku"
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": "O nas Galeria Bezpieczeństwo Luxtorpeda Lodowisko Strefa Czystego Powietrza Czarna Żmija Bike Park Mapa Noclegi Kamery Grupy Zaplanuj przygodę Na rowerze Na szlaku Na Śnieżnik Na Czarnej Na sportowo Nad wodą W okolicy INFO Aktualności Cennik Godziny otwarcia Praca – rekrutujemy!",
+            "next": "Twoje zimowe ferie kręcą się wokół nart i deski? Nie wyobrażasz sobie dnia bez śnieżnego szaleństwa i lubisz być w centrum wydarzeń? Skorzystaj z oferty naszych obiektów położonych bezpośrednio na stokach narciarskich."
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:54:11.120Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Oficjalna strona komunikuje ofertę tras i atrakcji zimowych, ale poziom trudności wymaga dalszej ręcznej normalizacji.",
+            "next": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!"
+          },
+          {
+            "field": "lifts",
+            "previous": null,
+            "next": "Zadzwoń lub wybierz wypożyczalnię Zadzwoń +48 533 542 384 lub Sprawdź trasę do jednej z wypożyczalni: Wypożyczalnia przy Efce Wypożyczalnia Czarna Perła Wypożyczalnia przy Luxtorpedzie Trasy narciarskie na Czarnej Górze Ośrodek Narciarski Czarna Góra to blisko 60 ha białego szaleństwa!"
+          },
+          {
+            "field": "parking",
+            "previous": null,
+            "next": "Przy Efce Wypożyczalnia tuż przy parkingu Czarna Perła, zaraz przy wjeździe."
+          },
+          {
+            "field": "gastronomy",
+            "previous": null,
+            "next": "Zadzwoń lub wybierz wypożyczalnię Zadzwoń +48 533 542 384 lub Sprawdź trasę do jednej z wypożyczalni: Wypożyczalnia przy Efce Wypożyczalnia Czarna Perła Wypożyczalnia przy Luxtorpedzie Gastronomia Restauracja Panorama Restauracja Panorama, zlokalizowana w Panorama ski, bike, spa & restaurant, swoją nazwę zawdzięcza wielkim przeszkleniom, zza których rozpościera się piękny widok na górski krajobraz."
+          },
+          {
+            "field": "skiSchool",
+            "previous": null,
+            "next": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!"
+          },
+          {
+            "field": "rental",
+            "previous": null,
+            "next": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!"
+          },
+          {
+            "field": "familyAttractions",
+            "previous": null,
+            "next": "Czarna Góra Resort | Całoroczny ośrodek górski w Strefie Czystego Powietrza Język: --> --> Znajdź nas na: --> --> PL --> Lato Zima Kup karnet Kup usługi dodatkowe Ośrodek Komunikat narciarski Wypożyczalnie Szkoła Snowup – nowość!"
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": null,
+            "next": "O nas Galeria Bezpieczeństwo Luxtorpeda Lodowisko Strefa Czystego Powietrza Czarna Żmija Bike Park Mapa Noclegi Kamery Grupy Zaplanuj przygodę Na rowerze Na szlaku Na Śnieżnik Na Czarnej Na sportowo Nad wodą W okolicy INFO Aktualności Cennik Godziny otwarcia Praca – rekrutujemy!"
+          },
+          {
+            "field": "shortRecommendation",
+            "previous": "Czarna Góra Resort to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras.",
+            "next": "Czarna Góra Resort to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi."
+          },
+          {
+            "field": "sourceStatus",
+            "previous": "temporarily_failed",
+            "next": "active"
+          },
+          {
+            "field": "notes",
+            "previous": [
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/atrakcje-zimowe/trasy/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9VifGU/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9VifGU/body.txt https://czarnagora.pl/atrakcje-zimowe/trasy/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/wypozyczalnie-cgr/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-QM2n7U/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-QM2n7U/body.txt https://czarnagora.pl/wypozyczalnie-cgr/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/szkola-narciarska/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-8bn9Ps/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-8bn9Ps/body.txt https://czarnagora.pl/szkola-narciarska/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-exYPhG/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-exYPhG/body.txt https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/gastronomia/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0yPZzl/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0yPZzl/body.txt https://czarnagora.pl/gastronomia/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/nocleg-stok/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-SxTYVZ/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-SxTYVZ/body.txt https://czarnagora.pl/nocleg-stok/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/wypozyczalnie-cgr/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-UUDItu/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-UUDItu/body.txt https://czarnagora.pl/wypozyczalnie-cgr/\ncurl: (6) Could not resolve host: czarnagora.pl\n)"
+            ],
+            "next": []
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:43:29.163Z",
+        "changes": [
+          {
+            "field": "notes",
+            "previous": [
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/atrakcje-zimowe/trasy/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/wypozyczalnie-cgr/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/szkola-narciarska/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/gastronomia/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/nocleg-stok/ (fetch failed)"
+            ],
+            "next": [
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/atrakcje-zimowe/trasy/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9VifGU/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9VifGU/body.txt https://czarnagora.pl/atrakcje-zimowe/trasy/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/wypozyczalnie-cgr/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-QM2n7U/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-QM2n7U/body.txt https://czarnagora.pl/wypozyczalnie-cgr/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/szkola-narciarska/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-8bn9Ps/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-8bn9Ps/body.txt https://czarnagora.pl/szkola-narciarska/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-exYPhG/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-exYPhG/body.txt https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/gastronomia/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0yPZzl/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0yPZzl/body.txt https://czarnagora.pl/gastronomia/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/nocleg-stok/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-SxTYVZ/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-SxTYVZ/body.txt https://czarnagora.pl/nocleg-stok/\ncurl: (6) Could not resolve host: czarnagora.pl\n)",
+              "Źródło chwilowo niedostępne: https://czarnagora.pl/wypozyczalnie-cgr/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-UUDItu/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-UUDItu/body.txt https://czarnagora.pl/wypozyczalnie-cgr/\ncurl: (6) Could not resolve host: czarnagora.pl\n)"
+            ]
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:41:19.497Z",
+        "changes": [
+          {
+            "field": "record",
+            "previous": null,
+            "next": "created"
+          }
+        ]
+      }
+    ],
+    "zieleniec-sport-arena": [
+      {
+        "at": "2026-04-10T12:35:28.120Z",
+        "changes": [
+          {
+            "field": "shortRecommendation",
+            "previous": "Zieleniec Sport Arena to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras.",
+            "next": "Zieleniec Sport Arena to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi."
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T12:01:46.473Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Poznaj wszystkie trasy narciarskie w Zieleńcu! Sprawdź długości i poziom trudności tras zjazdowych, przygotowanie tras biegowych i aktualne warunki. Zieleniec to raj dla narciarzy alpejskich i biegowych.",
+            "next": "Oficjalna strona opisuje rozbudowaną ofertę tras, ale poziomy trudności wymagają dalszej redakcyjnej klasyfikacji."
+          },
+          {
+            "field": "familyAttractions",
+            "previous": "Sprawdź szkoły narciarskie w Zieleńcu – nauka jazdy dla dzieci, dorosłych i całych rodzin. Instruktorzy, zajęcia grupowe i indywidualne, profesjonalna kadra i świetne warunki.",
+            "next": "Oficjalna komunikacja szkół narciarskich wskazuje na ofertę dla początkujących i dzieci."
+          },
+          {
+            "field": "shortRecommendation",
+            "previous": "Zieleniec Sport Arena to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi.",
+            "next": "Zieleniec Sport Arena to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras."
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:54:16.488Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Oficjalna strona opisuje rozbudowaną ofertę tras, ale poziomy trudności wymagają dalszej redakcyjnej klasyfikacji.",
+            "next": "Poznaj wszystkie trasy narciarskie w Zieleńcu! Sprawdź długości i poziom trudności tras zjazdowych, przygotowanie tras biegowych i aktualne warunki. Zieleniec to raj dla narciarzy alpejskich i biegowych."
+          },
+          {
+            "field": "lifts",
+            "previous": null,
+            "next": "Poznaj wszystkie trasy narciarskie w Zieleńcu! Sprawdź długości i poziom trudności tras zjazdowych, przygotowanie tras biegowych i aktualne warunki. Zieleniec to raj dla narciarzy alpejskich i biegowych."
+          },
+          {
+            "field": "parking",
+            "previous": null,
+            "next": "W całym ośrodku znajduje się ponad 3300 miejsc parkingowych, przy czym liczba ta nie uwzględnia autokarów oraz miejsc parkingowych przy hotelach i pensjonatach."
+          },
+          {
+            "field": "gastronomy",
+            "previous": null,
+            "next": "Poznaj najlepsze restauracje w Zieleńcu. Regionalna kuchnia, pyszne obiady po nartach i przytulne wnętrza. Sprawdź, gdzie warto zjeść podczas pobytu w Zieleńcu."
+          },
+          {
+            "field": "skiSchool",
+            "previous": null,
+            "next": "Sprawdź szkoły narciarskie w Zieleńcu – nauka jazdy dla dzieci, dorosłych i całych rodzin. Instruktorzy, zajęcia grupowe i indywidualne, profesjonalna kadra i świetne warunki."
+          },
+          {
+            "field": "rental",
+            "previous": null,
+            "next": "W Zieleniec Sport Arena funkcjonuje wiele wypożyczalni sprzętu narciarskiego, które dysponują profesjonalnym sprzętem narciarskich dla narciarzy w każdym wieku"
+          },
+          {
+            "field": "familyAttractions",
+            "previous": "Oficjalna komunikacja szkół narciarskich wskazuje na ofertę dla początkujących i dzieci.",
+            "next": "Sprawdź szkoły narciarskie w Zieleńcu – nauka jazdy dla dzieci, dorosłych i całych rodzin. Instruktorzy, zajęcia grupowe i indywidualne, profesjonalna kadra i świetne warunki."
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": null,
+            "next": "Szukasz noclegu w Zieleńcu? Sprawdź najlepsze pensjonaty, hotele i apartamenty tuż przy stoku. Komfortowy wypoczynek w Górach Orlickich – przez cały rok."
+          },
+          {
+            "field": "shortRecommendation",
+            "previous": "Zieleniec Sport Arena to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras.",
+            "next": "Zieleniec Sport Arena to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi."
+          },
+          {
+            "field": "sourceStatus",
+            "previous": "temporarily_failed",
+            "next": "active"
+          },
+          {
+            "field": "notes",
+            "previous": [
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6DDB6j/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6DDB6j/body.txt https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/wypozyczalnie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jfm8ub/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jfm8ub/body.txt https://zieleniec.pl/zima/wypozyczalnie\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/szkoly-narciarskie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-LsXEQd/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-LsXEQd/body.txt https://zieleniec.pl/zima/szkoly-narciarskie\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/wiecej/parking (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-iyRiZ6/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-iyRiZ6/body.txt https://zieleniec.pl/wiecej/parking\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/gastronomia (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9nuKNp/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9nuKNp/body.txt https://zieleniec.pl/gastronomia\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/noclegi (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-G6sglW/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-G6sglW/body.txt https://zieleniec.pl/noclegi\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/szkoly-narciarskie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-FtaQb0/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-FtaQb0/body.txt https://zieleniec.pl/zima/szkoly-narciarskie\ncurl: (6) Could not resolve host: zieleniec.pl\n)"
+            ],
+            "next": []
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:43:45.411Z",
+        "changes": [
+          {
+            "field": "notes",
+            "previous": [
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe (fetch failed)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/wypozyczalnie (fetch failed)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/szkoly-narciarskie (fetch failed)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/wiecej/parking (fetch failed)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/gastronomia (fetch failed)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/noclegi (fetch failed)"
+            ],
+            "next": [
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6DDB6j/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6DDB6j/body.txt https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/wypozyczalnie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jfm8ub/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jfm8ub/body.txt https://zieleniec.pl/zima/wypozyczalnie\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/szkoly-narciarskie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-LsXEQd/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-LsXEQd/body.txt https://zieleniec.pl/zima/szkoly-narciarskie\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/wiecej/parking (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-iyRiZ6/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-iyRiZ6/body.txt https://zieleniec.pl/wiecej/parking\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/gastronomia (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9nuKNp/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-9nuKNp/body.txt https://zieleniec.pl/gastronomia\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/noclegi (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-G6sglW/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-G6sglW/body.txt https://zieleniec.pl/noclegi\ncurl: (6) Could not resolve host: zieleniec.pl\n)",
+              "Źródło chwilowo niedostępne: https://zieleniec.pl/zima/szkoly-narciarskie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-FtaQb0/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-FtaQb0/body.txt https://zieleniec.pl/zima/szkoly-narciarskie\ncurl: (6) Could not resolve host: zieleniec.pl\n)"
+            ]
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:41:35.530Z",
+        "changes": [
+          {
+            "field": "record",
+            "previous": null,
+            "next": "created"
+          }
+        ]
+      }
+    ],
+    "kotelnica-bialczanska": [
+      {
+        "at": "2026-04-10T12:35:40.503Z",
+        "changes": [
+          {
+            "field": "notes",
+            "previous": [],
+            "next": [
+              "Oficjalny plan ośrodka nie publikuje jednoznacznej listy noclegów. Pole pozostawiono do dalszej integracji z oficjalnym źródłem."
+            ]
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T12:01:56.492Z",
+        "changes": [
+          {
+            "field": "lifts",
+            "previous": "Kotelnica dla wszystkich | Ośrodek Narciarski Kotelnica Białczańska Plan Ośrodka Na bieżąco Warunki narciarskie Aktualności Zaplanuj pobyt Cennik Wyciągi i trasy Szkoły narciarskie Trasy biegowe Wypożyczalnie Pogoda Snowpark Skibusy Warunki narciarskie Karnet Tatry Super Ski Ferie na Kotelnicy Kotelnica od kuchni O nas O Kotelnicy Inwestycje Godziny otwarcia Kontakt Kup karnet Kup karnet MENU EN Na bieżąco Warunki narciarskie Aktualności Zaplanuj pobyt Cennik Szkoły narciarskie Wypożyczalnie Snowpark Wyciągi i trasy Trasy biegowe Kamery Pogoda Gastronomia Skibusy Karnet Tatry Super Ski Eventy Kotelnica od kuchni O nas O Kotelnicy Inwestycje Godziny otwarcia Kontakt AD Kup karnet Kup karnet Kamery Pogoda Gastronomia Cennik Skibusy Godziny otwarcia Facebook Instagram YouTube Kup karnet Kamery Rozwiń Pogoda Cennik Skibusy Godziny otwarcia Facebook Instagram YouTube AD EN Kotelnica dla wszystkich W Białce Tatrzańskiej zimowa przygoda zaczyna się tam, gdzie śnieg spotyka się z radością wspólnie spędzonego czasu.",
+            "next": "Kotelnica Białczańska dla rodzin, fanów freestyle"
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": "Plan ośrodka",
+            "next": "Plan ośrodka | Ośrodek Narciarski Kotelnica Białczańska Plan Ośrodka Na bieżąco Warunki narciarskie Aktualności Zaplanuj pobyt Cennik Wyciągi i trasy Szkoły narciarskie Trasy biegowe Wypożyczalnie Pogoda Snowpark Skibusy Warunki..."
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:54:24.718Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Oficjalna strona wskazuje, że ośrodek jest komunikowany jako dostępny dla różnych grup narciarzy.",
+            "next": "Kotelnica Białczańska dla rodzin, fanów freestyle"
+          },
+          {
+            "field": "lifts",
+            "previous": null,
+            "next": "Kotelnica dla wszystkich | Ośrodek Narciarski Kotelnica Białczańska Plan Ośrodka Na bieżąco Warunki narciarskie Aktualności Zaplanuj pobyt Cennik Wyciągi i trasy Szkoły narciarskie Trasy biegowe Wypożyczalnie Pogoda Snowpark Skibusy Warunki narciarskie Karnet Tatry Super Ski Ferie na Kotelnicy Kotelnica od kuchni O nas O Kotelnicy Inwestycje Godziny otwarcia Kontakt Kup karnet Kup karnet MENU EN Na bieżąco Warunki narciarskie Aktualności Zaplanuj pobyt Cennik Szkoły narciarskie Wypożyczalnie Snowpark Wyciągi i trasy Trasy biegowe Kamery Pogoda Gastronomia Skibusy Karnet Tatry Super Ski Eventy Kotelnica od kuchni O nas O Kotelnicy Inwestycje Godziny otwarcia Kontakt AD Kup karnet Kup karnet Kamery Pogoda Gastronomia Cennik Skibusy Godziny otwarcia Facebook Instagram YouTube Kup karnet Kamery Rozwiń Pogoda Cennik Skibusy Godziny otwarcia Facebook Instagram YouTube AD EN Kotelnica dla wszystkich W Białce Tatrzańskiej zimowa przygoda zaczyna się tam, gdzie śnieg spotyka się z radością wspólnie spędzonego czasu."
+          },
+          {
+            "field": "parking",
+            "previous": null,
+            "next": "Jak dojechać do Kotelnicy Białczańskiej w Białce Tatrzańskiej. Dojazd samochodem, komunikacją publiczną i SkiBusami."
+          },
+          {
+            "field": "gastronomy",
+            "previous": "Oficjalny moduł Kotelnica od Kuchni opisuje zaplecze gastronomiczne i apres-ski.",
+            "next": "Blog gastronomiczny Kotelnicy Białczańskiej — przepisy, wywiady i kulisy kuchni."
+          },
+          {
+            "field": "skiSchool",
+            "previous": null,
+            "next": "Naucz się jeździć na nartach lub popraw swoją technikę na Kotelnicy z licencjonowanymi instruktorami. Profesjonalne lekcje narciarstwa i snowboardu dla dzieci i dorosłych w Szkole STOK i Snow Club."
+          },
+          {
+            "field": "rental",
+            "previous": null,
+            "next": "Profesjonalny sprzęt narciarski i snowboardowy do wypożyczenia na Kotelnicy. Serwis, ogrzewane szafki - U Maćka i Waluś Ski w Białce Tatrzańskiej."
+          },
+          {
+            "field": "familyAttractions",
+            "previous": "Oficjalna strona komunikuje ofertę przyjazną dla rodzin i osób zaczynających jazdę.",
+            "next": "Kotelnica Białczańska dla rodzin, fanów freestyle"
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": "Oficjalny plan ośrodka jest publikowany przez resort; szczegółowa baza noclegów wymaga dalszej integracji.",
+            "next": "Plan ośrodka"
+          },
+          {
+            "field": "shortRecommendation",
+            "previous": "Kotelnica Białczańska to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, gastronomię, noclegi.",
+            "next": "Kotelnica Białczańska to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi."
+          },
+          {
+            "field": "sourceStatus",
+            "previous": "temporarily_failed",
+            "next": "active"
+          },
+          {
+            "field": "notes",
+            "previous": [
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-95eRfu/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-95eRfu/body.txt https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/wypozyczalnie/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-zohfBx/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-zohfBx/body.txt https://bialkatatrzanska.pl/zima/wypozyczalnie/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/szkoly-narciarskie/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-2iQDWB/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-2iQDWB/body.txt https://bialkatatrzanska.pl/zima/szkoly-narciarskie/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/dojazd (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0PMdxx/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0PMdxx/body.txt https://bialkatatrzanska.pl/dojazd\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/kotelnica-od-kuchni/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-fMpILY/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-fMpILY/body.txt https://bialkatatrzanska.pl/kotelnica-od-kuchni/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/plan-osrodka (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-vEZlbW/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-vEZlbW/body.txt https://bialkatatrzanska.pl/plan-osrodka\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JSlsus/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JSlsus/body.txt https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)"
+            ],
+            "next": []
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:44:01.665Z",
+        "changes": [
+          {
+            "field": "notes",
+            "previous": [
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/wypozyczalnie/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/szkoly-narciarskie/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/dojazd (fetch failed)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/kotelnica-od-kuchni/ (fetch failed)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/plan-osrodka (fetch failed)"
+            ],
+            "next": [
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-95eRfu/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-95eRfu/body.txt https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/wypozyczalnie/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-zohfBx/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-zohfBx/body.txt https://bialkatatrzanska.pl/zima/wypozyczalnie/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/szkoly-narciarskie/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-2iQDWB/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-2iQDWB/body.txt https://bialkatatrzanska.pl/zima/szkoly-narciarskie/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/dojazd (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0PMdxx/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-0PMdxx/body.txt https://bialkatatrzanska.pl/dojazd\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/kotelnica-od-kuchni/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-fMpILY/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-fMpILY/body.txt https://bialkatatrzanska.pl/kotelnica-od-kuchni/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/plan-osrodka (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-vEZlbW/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-vEZlbW/body.txt https://bialkatatrzanska.pl/plan-osrodka\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)",
+              "Źródło chwilowo niedostępne: https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/ (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JSlsus/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JSlsus/body.txt https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/\ncurl: (6) Could not resolve host: bialkatatrzanska.pl\n)"
+            ]
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:41:51.565Z",
+        "changes": [
+          {
+            "field": "record",
+            "previous": null,
+            "next": "created"
+          }
+        ]
+      }
+    ],
+    "male-ciche": [
+      {
+        "at": "2026-04-10T12:35:45.762Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Zapisy online Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat.",
+            "next": "Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat."
+          },
+          {
+            "field": "skiSchool",
+            "previous": "Zajęcia indywidualne dedykowane są zar&oacute;wno dzieciom jak i osobom dorosłym. Lekcja trwa około 55 minut. W jej czasie instruktorzy uczą prawidłowych technik zgodnie z Programem Nauczania Narciarstwa Zjazdowego SITN PZN oraz Programem Nauczania Snowboardu...",
+            "next": "Zajęcia indywidualne dedykowane są zarówno dzieciom jak i osobom dorosłym. Lekcja trwa około 55 minut. W jej czasie instruktorzy uczą prawidłowych technik zgodnie z Programem Nauczania Narciarstwa Zjazdowego SITN PZN oraz Programem Nauczania Snowboardu SITS ...."
+          },
+          {
+            "field": "familyAttractions",
+            "previous": "Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Zapisy online Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat.",
+            "next": "Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat."
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": "Oficjalna strona poleca noclegi w pobliżu stoku, m.in. Willa Tatry, Staszelówka, Galicówka, DW \"Poronianka\", Pokoje gościnne Tarasówka i Apartamenty Małe Ciche.",
+            "next": "Oficjalna strona poleca noclegi w pobliżu stoku, m.in. Dom wczasowy Na Polanie, Galicówka, Apartamenty Małe Ciche, Willa Bustryk, Staszelówka i DW \"Poronianka\"."
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T12:02:01.732Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Wyciągi Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Wyciągi Interaktywna mapa 360 Wyciągi narciarskie Kolej Zgorzelisko Express Kolej Małe Ciche Wyciąg orczykowy Duży Wyciąg taśmowy Wyciąg orczykowy Zgorzelisko Wyciąg taśmowy Zgorzelisko Pokrywa śniegu Godziny otwarcia Stacji Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp.",
+            "next": "Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Zapisy online Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat."
+          },
+          {
+            "field": "lifts",
+            "previous": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Wyciągi Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Wyciągi Interaktywna mapa 360 Wyciągi narciarskie Kolej Zgorzelisko Express Kolej Małe Ciche Wyciąg orczykowy Duży Wyciąg taśmowy Wyciąg orczykowy Zgorzelisko Wyciąg taśmowy Zgorzelisko Pokrywa śniegu Godziny otwarcia Stacji Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp.",
+            "next": "Na oficjalnej stronie stacji wymieniono Kolej Zgorzelisko Express, Kolej Małe Ciche, Wyciąg orczykowy Duży, Wyciąg taśmowy, Wyciąg orczykowy Zgorzelisko i Wyciąg taśmowy Zgorzelisko."
+          },
+          {
+            "field": "gastronomy",
+            "previous": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Gastronomia Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Gastronomia Interaktywna mapa 360 Restauracja Małe Ciche Restauracja Bistro Dolna Stacja Karczma Regionalna Tatrzański Bór Gospoda U Olejorzy Szałas Pod Wilkiem Karczma Pod Groniem Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp.",
+            "next": "Oficjalna strona wymienia lokale gastronomiczne przy stacji: Restauracja Małe Ciche, Restauracja Bistro Dolna Stacja, Karczma Regionalna Tatrzański Bór, Gospoda U Olejorzy i Szałas Pod Wilkiem."
+          },
+          {
+            "field": "skiSchool",
+            "previous": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Lekcje indywidualne Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Lekcje indywidualne Interaktywna mapa 360 Zajęcia indywidualne Zajęcia indywidualne dedykowane są zar&oacute;wno dzieciom jak i osobom dorosłym.",
+            "next": "Zajęcia indywidualne dedykowane są zar&oacute;wno dzieciom jak i osobom dorosłym. Lekcja trwa około 55 minut. W jej czasie instruktorzy uczą prawidłowych technik zgodnie z Programem Nauczania Narciarstwa Zjazdowego SITN PZN oraz Programem Nauczania Snowboardu..."
+          },
+          {
+            "field": "rental",
+            "previous": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Wypożyczalnie Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Wypożyczalnie Interaktywna mapa 360 Wypożyczalnia u Galicy Wypożyczalnia Szałas Pod Wilkiem Zgorzelisko Wypożyczalnia Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp.",
+            "next": "Na miejscu działają Wypożyczalnia u Galicy, Wypożyczalnia Szałas Pod Wilkiem Zgorzelisko i Wypożyczalnia."
+          },
+          {
+            "field": "familyAttractions",
+            "previous": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Kursy feryjne dla dzieci Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Kursy feryjne dla dzieci Zapisy online Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Zapisy online Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok.",
+            "next": "Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Zapisy online Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat."
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Noclegi Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Noclegi Interaktywna mapa 360 Polecane noclegi Dom wczasowy Na Polanie Staszelówka Willa Bustryk Dworek Małocichowiański Pokoje gościnne Tarasówka U Jagódki Willa Tatry Apartamenty Małe Ciche Galicówka Tatrzański Bór Apartamenty DW \"Poronianka\" U Cornego Pokoje gościnne u Ani Willa Małe Ciche Pokoje gościnne Szymonek U Zbójnika II U Bujaka - pokoje regionalne Pokoje Gościnne \"Pod Limbami\" Wynajem Pokoi Marek Pawlikowski Pokoje Gościnne Krystyna i Andrzej Łukaszczyk Domek i pokoje u Ani i Andrzeja Pawlikowskich Pokoje Gościnne \"u Lutki\" Willa Zgorzelisko U Kasi i Janusza - Pokoje gościnne DW Anna Maria \"Pod Limbami\" Małe Ciche Pokoje \" U Joli \" Domek Apartament \"RiverHut\" Willa Lichajówka Pokoje u Szymańskich Pokoje Gościnne Maria i Tadeusz Pawlikowscy Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp.",
+            "next": "Oficjalna strona poleca noclegi w pobliżu stoku, m.in. Willa Tatry, Staszelówka, Galicówka, DW \"Poronianka\", Pokoje gościnne Tarasówka i Apartamenty Małe Ciche."
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:54:30.001Z",
+        "changes": [
+          {
+            "field": "level",
+            "previous": "Oficjalna strona stacji opisuje infrastrukturę narciarską, ale poziomy tras wymagają dalszego doprecyzowania.",
+            "next": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Wyciągi Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Wyciągi Interaktywna mapa 360 Wyciągi narciarskie Kolej Zgorzelisko Express Kolej Małe Ciche Wyciąg orczykowy Duży Wyciąg taśmowy Wyciąg orczykowy Zgorzelisko Wyciąg taśmowy Zgorzelisko Pokrywa śniegu Godziny otwarcia Stacji Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp."
+          },
+          {
+            "field": "lifts",
+            "previous": null,
+            "next": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Wyciągi Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Wyciągi Interaktywna mapa 360 Wyciągi narciarskie Kolej Zgorzelisko Express Kolej Małe Ciche Wyciąg orczykowy Duży Wyciąg taśmowy Wyciąg orczykowy Zgorzelisko Wyciąg taśmowy Zgorzelisko Pokrywa śniegu Godziny otwarcia Stacji Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp."
+          },
+          {
+            "field": "gastronomy",
+            "previous": null,
+            "next": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Gastronomia Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Gastronomia Interaktywna mapa 360 Restauracja Małe Ciche Restauracja Bistro Dolna Stacja Karczma Regionalna Tatrzański Bór Gospoda U Olejorzy Szałas Pod Wilkiem Karczma Pod Groniem Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp."
+          },
+          {
+            "field": "skiSchool",
+            "previous": null,
+            "next": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Lekcje indywidualne Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Lekcje indywidualne Interaktywna mapa 360 Zajęcia indywidualne Zajęcia indywidualne dedykowane są zar&oacute;wno dzieciom jak i osobom dorosłym."
+          },
+          {
+            "field": "rental",
+            "previous": null,
+            "next": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Wypożyczalnie Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Wypożyczalnie Interaktywna mapa 360 Wypożyczalnia u Galicy Wypożyczalnia Szałas Pod Wilkiem Zgorzelisko Wypożyczalnia Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp."
+          },
+          {
+            "field": "familyAttractions",
+            "previous": "Oficjalna szkoła narciarska komunikuje ofertę kursów dla dzieci.",
+            "next": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Kursy feryjne dla dzieci Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Kursy feryjne dla dzieci Zapisy online Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Zapisy online Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok."
+          },
+          {
+            "field": "accommodationNearby",
+            "previous": null,
+            "next": "Oficjalna strona Stacji Narciarskiej Małe Ciche: Noclegi Toggle navigation Home News Stacja narciarska Kamery na stoku Karnety online Wyciągi Wypożyczalnie Mapa stoku Regulaminy Film promocyjny Noclegi Gastronomia Ski Bus Małe Ciche Interaktywna mapa 360 Szkoła narciarska Kurs sylwestrowy Kursy feryjne dla dzieci Kursy feryjne dla dorosłych Kursy feryjne snowboardowe Lekcje indywidualne Praca Cennik 25/26 Kontakt Kup ONLINE Noclegi Interaktywna mapa 360 Polecane noclegi Dom wczasowy Na Polanie Staszelówka Willa Bustryk Dworek Małocichowiański Pokoje gościnne Tarasówka U Jagódki Willa Tatry Apartamenty Małe Ciche Galicówka Tatrzański Bór Apartamenty DW \"Poronianka\" U Cornego Pokoje gościnne u Ani Willa Małe Ciche Pokoje gościnne Szymonek U Zbójnika II U Bujaka - pokoje regionalne Pokoje Gościnne \"Pod Limbami\" Wynajem Pokoi Marek Pawlikowski Pokoje Gościnne Krystyna i Andrzej Łukaszczyk Domek i pokoje u Ani i Andrzeja Pawlikowskich Pokoje Gościnne \"u Lutki\" Willa Zgorzelisko U Kasi i Janusza - Pokoje gościnne DW Anna Maria \"Pod Limbami\" Małe Ciche Pokoje \" U Joli \" Domek Apartament \"RiverHut\" Willa Lichajówka Pokoje u Szymańskich Pokoje Gościnne Maria i Tadeusz Pawlikowscy Szkoła narciarska Kamery na stoku Wyciągi Wypożyczalnie Film promocyjny Noclegi Gastronomia Interaktywna mapa 360 Realizacja: Advélo &copy; Copyright by Stacja Narciarska Małe Ciche Sp."
+          },
+          {
+            "field": "shortRecommendation",
+            "previous": "Małe Ciche to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras.",
+            "next": "Małe Ciche to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi."
+          },
+          {
+            "field": "sourceStatus",
+            "previous": "temporarily_failed",
+            "next": "active"
+          },
+          {
+            "field": "notes",
+            "previous": [
+              "Brak jednoznacznej informacji o parkingu na oficjalnej stronie stacji. Pole pozostawiono do weryfikacji.",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/wyciagi (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JitBKU/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JitBKU/body.txt https://maleciche.com/stacja-narciarska/wyciagi\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/wypozyczalnie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-mH8dH2/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-mH8dH2/body.txt https://maleciche.com/stacja-narciarska/wypozyczalnie\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/szkola-narciarska/lekcje-indywidualne (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-ohL5mu/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-ohL5mu/body.txt https://maleciche.com/szkola-narciarska/lekcje-indywidualne\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6LqEJy/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6LqEJy/body.txt https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/gastronomia (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jH6oY2/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jH6oY2/body.txt https://maleciche.com/stacja-narciarska/gastronomia\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/noclegi (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-lrSZWR/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-lrSZWR/body.txt https://maleciche.com/stacja-narciarska/noclegi\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-I7Tg9d/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-I7Tg9d/body.txt https://maleciche.com/stacja-narciarska\ncurl: (6) Could not resolve host: maleciche.com\n)"
+            ],
+            "next": [
+              "Brak jednoznacznej informacji o parkingu na oficjalnej stronie stacji. Pole pozostawiono do weryfikacji."
+            ]
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:44:17.909Z",
+        "changes": [
+          {
+            "field": "notes",
+            "previous": [
+              "Brak jednoznacznej informacji o parkingu na oficjalnej stronie stacji. Pole pozostawiono do weryfikacji.",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/wyciagi (fetch failed)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/wypozyczalnie (fetch failed)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/szkola-narciarska/lekcje-indywidualne (fetch failed)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci (fetch failed)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/gastronomia (fetch failed)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/noclegi (fetch failed)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska (fetch failed)"
+            ],
+            "next": [
+              "Brak jednoznacznej informacji o parkingu na oficjalnej stronie stacji. Pole pozostawiono do weryfikacji.",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/wyciagi (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JitBKU/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-JitBKU/body.txt https://maleciche.com/stacja-narciarska/wyciagi\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/wypozyczalnie (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-mH8dH2/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-mH8dH2/body.txt https://maleciche.com/stacja-narciarska/wypozyczalnie\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/szkola-narciarska/lekcje-indywidualne (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-ohL5mu/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-ohL5mu/body.txt https://maleciche.com/szkola-narciarska/lekcje-indywidualne\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6LqEJy/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-6LqEJy/body.txt https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/gastronomia (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jH6oY2/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-jH6oY2/body.txt https://maleciche.com/stacja-narciarska/gastronomia\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska/noclegi (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-lrSZWR/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-lrSZWR/body.txt https://maleciche.com/stacja-narciarska/noclegi\ncurl: (6) Could not resolve host: maleciche.com\n)",
+              "Źródło chwilowo niedostępne: https://maleciche.com/stacja-narciarska (Command failed: curl -L -sS --max-time 12 -A KierunekStokBot/1.0 (+https://kierunek-stok-site.vercel.app) -D /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-I7Tg9d/headers.txt -o /var/folders/j5/r2_96xd16lx1sw41yf6mj9zw0000gn/T/kierunek-stok-I7Tg9d/body.txt https://maleciche.com/stacja-narciarska\ncurl: (6) Could not resolve host: maleciche.com\n)"
+            ]
+          }
+        ]
+      },
+      {
+        "at": "2026-04-10T11:42:07.598Z",
+        "changes": [
+          {
+            "field": "record",
+            "previous": null,
+            "next": "created"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -2,6 +2,7 @@ import { PageShell } from "../../components/page-shell";
 import { SectionHeading } from "../../components/section-heading";
 import { SiteHeader } from "../../components/site-header";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getSlopeBySlug, slopes } from "../../lib/content";
 
@@ -83,12 +84,12 @@ export default async function SlopePage({ params }: PageProps) {
         title={slope.name}
         actions={
           <>
-            <a className="button button-primary" href="/">
+            <Link className="button button-primary" href="/">
               Wroc na strone glowna
-            </a>
-            <a className="button button-secondary" href="/stoki">
+            </Link>
+            <Link className="button button-secondary" href="/stoki">
               Zobacz pozostale stoki
-            </a>
+            </Link>
           </>
         }
       />
@@ -243,23 +244,23 @@ export default async function SlopePage({ params }: PageProps) {
             <article className="topic-card">
               <h3>Powrot do katalogu</h3>
               <p>Ta podstrona powinna prowadzic z powrotem do indeksu wszystkich osrodkow.</p>
-              <a className="text-link" href="/stoki">
+              <Link className="text-link" href="/stoki">
                 Zobacz wszystkie stoki
-              </a>
+              </Link>
             </article>
             <article className="topic-card">
               <h3>Poradniki dla poczatkujacych</h3>
               <p>W kolejnych etapach warto spinac opisy stokow z poradnikami dla konkretnych grup.</p>
-              <a className="text-link" href="/#poczatki-na-nartach">
+              <Link className="text-link" href="/#poczatki-na-nartach">
                 Przejdz do poradnikow
-              </a>
+              </Link>
             </article>
             <article className="topic-card">
               <h3>Newsy i wydarzenia</h3>
               <p>Strony stokow moga byc zasilane newsami sezonowymi, zmianami tras i eventami.</p>
-              <a className="text-link" href="/#newsy-i-wydarzenia">
+              <Link className="text-link" href="/#newsy-i-wydarzenia">
                 Zobacz blok newsow
-              </a>
+              </Link>
             </article>
           </div>
         </section>

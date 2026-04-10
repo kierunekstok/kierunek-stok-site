@@ -1,0 +1,58 @@
+export const resortSourceConfigs = [
+  {
+    name: "Czarna Góra Resort",
+    slug: "czarna-gora-resort",
+    officialWebsite: "https://czarnagora.pl/",
+    sources: {
+      lifts: "https://czarnagora.pl/atrakcje-zimowe/trasy/",
+      rental: "https://czarnagora.pl/wypozyczalnie-cgr/",
+      skiSchool: "https://czarnagora.pl/szkola-narciarska/",
+      familyAttractions: "https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/",
+      gastronomy: "https://czarnagora.pl/gastronomia/",
+      accommodationNearby: "https://czarnagora.pl/nocleg-stok/",
+      parking: "https://czarnagora.pl/wypozyczalnie-cgr/",
+    },
+  },
+  {
+    name: "Zieleniec Sport Arena",
+    slug: "zieleniec-sport-arena",
+    officialWebsite: "https://zieleniec.pl/",
+    sources: {
+      lifts: "https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe",
+      rental: "https://zieleniec.pl/zima/wypozyczalnie",
+      skiSchool: "https://zieleniec.pl/zima/szkoly-narciarskie",
+      parking: "https://zieleniec.pl/wiecej/parking",
+      gastronomy: "https://zieleniec.pl/gastronomia",
+      accommodationNearby: "https://zieleniec.pl/noclegi",
+      familyAttractions: "https://zieleniec.pl/zima/szkoly-narciarskie",
+    },
+  },
+  {
+    name: "Kotelnica Białczańska",
+    slug: "kotelnica-bialczanska",
+    officialWebsite: "https://bialkatatrzanska.pl/",
+    sources: {
+      lifts: "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/",
+      rental: "https://bialkatatrzanska.pl/zima/wypozyczalnie/",
+      skiSchool: "https://bialkatatrzanska.pl/zima/szkoly-narciarskie/",
+      parking: "https://bialkatatrzanska.pl/dojazd",
+      gastronomy: "https://bialkatatrzanska.pl/kotelnica-od-kuchni/",
+      accommodationNearby: "https://bialkatatrzanska.pl/plan-osrodka",
+      familyAttractions: "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/",
+    },
+  },
+  {
+    name: "Małe Ciche",
+    slug: "male-ciche",
+    officialWebsite: "https://maleciche.com/",
+    sources: {
+      lifts: "https://maleciche.com/stacja-narciarska/wyciagi",
+      rental: "https://maleciche.com/stacja-narciarska/wypozyczalnie",
+      skiSchool: "https://maleciche.com/szkola-narciarska/lekcje-indywidualne",
+      familyAttractions: "https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci",
+      gastronomy: "https://maleciche.com/stacja-narciarska/gastronomia",
+      accommodationNearby: "https://maleciche.com/stacja-narciarska/noclegi",
+      parking: "https://maleciche.com/stacja-narciarska",
+    },
+  },
+];

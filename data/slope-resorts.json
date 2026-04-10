@@ -1,0 +1,250 @@
+{
+  "generatedAt": "2026-04-10T12:35:45.762Z",
+  "resorts": [
+    {
+      "name": "Czarna Góra Resort",
+      "slug": "czarna-gora-resort",
+      "officialWebsite": "https://czarnagora.pl/",
+      "sourceUrls": [
+        "https://czarnagora.pl/atrakcje-zimowe/trasy/",
+        "https://czarnagora.pl/wypozyczalnie-cgr/",
+        "https://czarnagora.pl/szkola-narciarska/",
+        "https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/",
+        "https://czarnagora.pl/gastronomia/",
+        "https://czarnagora.pl/nocleg-stok/",
+        "https://czarnagora.pl/wypozyczalnie-cgr/"
+      ],
+      "level": "Ośrodek Narciarski Czarna Góra to blisko 60 ha białego szaleństwa! Trasy zjazdowe obejmują północno-wschodnie stoki Czarnej Góry (1 205 m.n.p.m.) i Żmijowca (1 153 m.n.p.m.). Każdy znajdzie tu coś dla siebie. Odkryj",
+      "lifts": "Ośrodek Narciarski Czarna Góra to blisko 60 ha białego szaleństwa! Trasy zjazdowe obejmują północno-wschodnie stoki Czarnej Góry (1 205 m.n.p.m.) i Żmijowca (1 153 m.n.p.m.). Każdy znajdzie tu coś dla siebie. Odkryj",
+      "parking": "Wypożyczalnia tuż przy parkingu Czarna Perła, zaraz przy wjeździe. Blisko kolei Efka. Największa z dostępnych na terenie ośrodka, w budynku znajduje się również serwis sprzętu.",
+      "gastronomy": "Restauracja Panorama, zlokalizowana w Panorama ski, bike, spa & restaurant, swoją nazwę zawdzięcza wielkim przeszkleniom, zza których rozpościera się piękny widok na górski krajobraz. Przy ładnej pogodzie warto wyjść na ogromny taras, z którego jeszcze lepiej...",
+      "skiSchool": "Szkolenia indywidualne prowadzone są zarówno w trakcie jazd dziennych, jak i nocnych – od 9:00 do 20:00. Czas trwania zajęć jest dowolny – począwszy od półgodzinnego przypomnienia aż po całodzienne zajęcia. Największą zaletą tego sposobu...",
+      "rental": "Czarna Góra Resort • 3 lokalizacje Wypożyczalnie nart i snowboardu Wybierz najbliższą wypożyczalnię, dobierz sprzęt i ruszaj na stok. Szybka obsługa, serwis na miejscu i jasny cennik. Chcesz wypożyczyć sprzęt? Wybierz lokalizację",
+      "familyAttractions": "Twoje dziecko uwielbia zimę i chciałbyś, żeby jak najszybciej poznało radość, jaką dają zimowe sporty? Zapisz je na lekcje w Szkole Narciarskiej Czarna Góra. Naukę rozpoczynamy z dziećmi już w wieku",
+      "accommodationNearby": "Twoje zimowe ferie kręcą się wokół nart i deski? Nie wyobrażasz sobie dnia bez śnieżnego szaleństwa i lubisz być w centrum wydarzeń? Skorzystaj z oferty naszych obiektów położonych bezpośrednio na stokach narciarskich.",
+      "shortRecommendation": "Czarna Góra Resort to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi.",
+      "fieldSources": {
+        "level": [
+          "https://czarnagora.pl/atrakcje-zimowe/trasy/"
+        ],
+        "lifts": [
+          "https://czarnagora.pl/atrakcje-zimowe/trasy/"
+        ],
+        "parking": [
+          "https://czarnagora.pl/wypozyczalnie-cgr/"
+        ],
+        "gastronomy": [
+          "https://czarnagora.pl/gastronomia/"
+        ],
+        "skiSchool": [
+          "https://czarnagora.pl/szkola-narciarska/"
+        ],
+        "rental": [
+          "https://czarnagora.pl/wypozyczalnie-cgr/"
+        ],
+        "familyAttractions": [
+          "https://czarnagora.pl/atrakcje-zimowe/szkola-narciarska-dzieci/",
+          "https://czarnagora.pl/szkola-narciarska/"
+        ],
+        "accommodationNearby": [
+          "https://czarnagora.pl/nocleg-stok/"
+        ],
+        "shortRecommendation": [
+          "https://czarnagora.pl/atrakcje-zimowe/trasy/",
+          "https://czarnagora.pl/szkola-narciarska/",
+          "https://czarnagora.pl/wypozyczalnie-cgr/",
+          "https://czarnagora.pl/gastronomia/"
+        ]
+      },
+      "lastCheckedAt": "2026-04-10T12:35:22.875Z",
+      "lastUpdatedAt": "2026-04-10T12:01:41.167Z",
+      "sourceStatus": "active",
+      "notes": [],
+      "errorMessage": null
+    },
+    {
+      "name": "Kotelnica Białczańska",
+      "slug": "kotelnica-bialczanska",
+      "officialWebsite": "https://bialkatatrzanska.pl/",
+      "sourceUrls": [
+        "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/",
+        "https://bialkatatrzanska.pl/zima/wypozyczalnie/",
+        "https://bialkatatrzanska.pl/zima/szkoly-narciarskie/",
+        "https://bialkatatrzanska.pl/dojazd",
+        "https://bialkatatrzanska.pl/kotelnica-od-kuchni/",
+        "https://bialkatatrzanska.pl/plan-osrodka",
+        "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/"
+      ],
+      "level": "Kotelnica Białczańska dla rodzin, fanów freestyle",
+      "lifts": "Kotelnica Białczańska dla rodzin, fanów freestyle",
+      "parking": "Jak dojechać do Kotelnicy Białczańskiej w Białce Tatrzańskiej. Dojazd samochodem, komunikacją publiczną i SkiBusami.",
+      "gastronomy": "Blog gastronomiczny Kotelnicy Białczańskiej — przepisy, wywiady i kulisy kuchni.",
+      "skiSchool": "Naucz się jeździć na nartach lub popraw swoją technikę na Kotelnicy z licencjonowanymi instruktorami. Profesjonalne lekcje narciarstwa i snowboardu dla dzieci i dorosłych w Szkole STOK i Snow Club.",
+      "rental": "Profesjonalny sprzęt narciarski i snowboardowy do wypożyczenia na Kotelnicy. Serwis, ogrzewane szafki - U Maćka i Waluś Ski w Białce Tatrzańskiej.",
+      "familyAttractions": "Kotelnica Białczańska dla rodzin, fanów freestyle",
+      "accommodationNearby": "Plan ośrodka | Ośrodek Narciarski Kotelnica Białczańska Plan Ośrodka Na bieżąco Warunki narciarskie Aktualności Zaplanuj pobyt Cennik Wyciągi i trasy Szkoły narciarskie Trasy biegowe Wypożyczalnie Pogoda Snowpark Skibusy Warunki...",
+      "shortRecommendation": "Kotelnica Białczańska to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi.",
+      "fieldSources": {
+        "level": [
+          "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/"
+        ],
+        "lifts": [
+          "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/"
+        ],
+        "parking": [
+          "https://bialkatatrzanska.pl/dojazd"
+        ],
+        "gastronomy": [
+          "https://bialkatatrzanska.pl/kotelnica-od-kuchni/"
+        ],
+        "skiSchool": [
+          "https://bialkatatrzanska.pl/zima/szkoly-narciarskie/"
+        ],
+        "rental": [
+          "https://bialkatatrzanska.pl/zima/wypozyczalnie/"
+        ],
+        "familyAttractions": [
+          "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/"
+        ],
+        "accommodationNearby": [
+          "https://bialkatatrzanska.pl/plan-osrodka"
+        ],
+        "shortRecommendation": [
+          "https://bialkatatrzanska.pl/zima/kotelnica-dla-wszystkich/",
+          "https://bialkatatrzanska.pl/zima/szkoly-narciarskie/",
+          "https://bialkatatrzanska.pl/zima/wypozyczalnie/",
+          "https://bialkatatrzanska.pl/kotelnica-od-kuchni/"
+        ]
+      },
+      "lastCheckedAt": "2026-04-10T12:35:40.503Z",
+      "lastUpdatedAt": "2026-04-10T12:35:40.503Z",
+      "sourceStatus": "active",
+      "notes": [
+        "Oficjalny plan ośrodka nie publikuje jednoznacznej listy noclegów. Pole pozostawiono do dalszej integracji z oficjalnym źródłem."
+      ],
+      "errorMessage": null
+    },
+    {
+      "name": "Małe Ciche",
+      "slug": "male-ciche",
+      "officialWebsite": "https://maleciche.com/",
+      "sourceUrls": [
+        "https://maleciche.com/stacja-narciarska/wyciagi",
+        "https://maleciche.com/stacja-narciarska/wypozyczalnie",
+        "https://maleciche.com/szkola-narciarska/lekcje-indywidualne",
+        "https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci",
+        "https://maleciche.com/stacja-narciarska/gastronomia",
+        "https://maleciche.com/stacja-narciarska/noclegi",
+        "https://maleciche.com/stacja-narciarska"
+      ],
+      "level": "Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat.",
+      "lifts": "Na oficjalnej stronie stacji wymieniono Kolej Zgorzelisko Express, Kolej Małe Ciche, Wyciąg orczykowy Duży, Wyciąg taśmowy, Wyciąg orczykowy Zgorzelisko i Wyciąg taśmowy Zgorzelisko.",
+      "parking": null,
+      "gastronomy": "Oficjalna strona wymienia lokale gastronomiczne przy stacji: Restauracja Małe Ciche, Restauracja Bistro Dolna Stacja, Karczma Regionalna Tatrzański Bór, Gospoda U Olejorzy i Szałas Pod Wilkiem.",
+      "skiSchool": "Zajęcia indywidualne dedykowane są zarówno dzieciom jak i osobom dorosłym. Lekcja trwa około 55 minut. W jej czasie instruktorzy uczą prawidłowych technik zgodnie z Programem Nauczania Narciarstwa Zjazdowego SITN PZN oraz Programem Nauczania Snowboardu SITS ....",
+      "rental": "Na miejscu działają Wypożyczalnia u Galicy, Wypożyczalnia Szałas Pod Wilkiem Zgorzelisko i Wypożyczalnia.",
+      "familyAttractions": "Kursy narciarskie dla dzieci to program specjalnie stworzony i dopasowany do umiejętności najmłodszych narciarzy w wieku ok. 4 - 12 lat.",
+      "accommodationNearby": "Oficjalna strona poleca noclegi w pobliżu stoku, m.in. Dom wczasowy Na Polanie, Galicówka, Apartamenty Małe Ciche, Willa Bustryk, Staszelówka i DW \"Poronianka\".",
+      "shortRecommendation": "Małe Ciche to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi.",
+      "fieldSources": {
+        "level": [
+          "https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci"
+        ],
+        "lifts": [
+          "https://maleciche.com/stacja-narciarska/wyciagi"
+        ],
+        "parking": [
+          "https://maleciche.com/stacja-narciarska"
+        ],
+        "gastronomy": [
+          "https://maleciche.com/stacja-narciarska/gastronomia"
+        ],
+        "skiSchool": [
+          "https://maleciche.com/szkola-narciarska/lekcje-indywidualne"
+        ],
+        "rental": [
+          "https://maleciche.com/stacja-narciarska/wypozyczalnie"
+        ],
+        "familyAttractions": [
+          "https://maleciche.com/szkola-narciarska/kursy-feryjne-dla-dzieci"
+        ],
+        "accommodationNearby": [
+          "https://maleciche.com/stacja-narciarska/noclegi"
+        ],
+        "shortRecommendation": [
+          "https://maleciche.com/stacja-narciarska/wyciagi",
+          "https://maleciche.com/szkola-narciarska/lekcje-indywidualne",
+          "https://maleciche.com/stacja-narciarska/wypozyczalnie",
+          "https://maleciche.com/stacja-narciarska/noclegi"
+        ]
+      },
+      "lastCheckedAt": "2026-04-10T12:35:45.762Z",
+      "lastUpdatedAt": "2026-04-10T12:35:45.762Z",
+      "sourceStatus": "active",
+      "notes": [
+        "Brak jednoznacznej informacji o parkingu na oficjalnej stronie stacji. Pole pozostawiono do weryfikacji."
+      ],
+      "errorMessage": null
+    },
+    {
+      "name": "Zieleniec Sport Arena",
+      "slug": "zieleniec-sport-arena",
+      "officialWebsite": "https://zieleniec.pl/",
+      "sourceUrls": [
+        "https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe",
+        "https://zieleniec.pl/zima/wypozyczalnie",
+        "https://zieleniec.pl/zima/szkoly-narciarskie",
+        "https://zieleniec.pl/wiecej/parking",
+        "https://zieleniec.pl/gastronomia",
+        "https://zieleniec.pl/noclegi",
+        "https://zieleniec.pl/zima/szkoly-narciarskie"
+      ],
+      "level": "Oficjalna strona opisuje rozbudowaną ofertę tras, ale poziomy trudności wymagają dalszej redakcyjnej klasyfikacji.",
+      "lifts": "Poznaj wszystkie trasy narciarskie w Zieleńcu! Sprawdź długości i poziom trudności tras zjazdowych, przygotowanie tras biegowych i aktualne warunki. Zieleniec to raj dla narciarzy alpejskich i biegowych.",
+      "parking": "W całym ośrodku znajduje się ponad 3300 miejsc parkingowych, przy czym liczba ta nie uwzględnia autokarów oraz miejsc parkingowych przy hotelach i pensjonatach.",
+      "gastronomy": "Poznaj najlepsze restauracje w Zieleńcu. Regionalna kuchnia, pyszne obiady po nartach i przytulne wnętrza. Sprawdź, gdzie warto zjeść podczas pobytu w Zieleńcu.",
+      "skiSchool": "Sprawdź szkoły narciarskie w Zieleńcu – nauka jazdy dla dzieci, dorosłych i całych rodzin. Instruktorzy, zajęcia grupowe i indywidualne, profesjonalna kadra i świetne warunki.",
+      "rental": "W Zieleniec Sport Arena funkcjonuje wiele wypożyczalni sprzętu narciarskiego, które dysponują profesjonalnym sprzętem narciarskich dla narciarzy w każdym wieku",
+      "familyAttractions": "Oficjalna komunikacja szkół narciarskich wskazuje na ofertę dla początkujących i dzieci.",
+      "accommodationNearby": "Szukasz noclegu w Zieleńcu? Sprawdź najlepsze pensjonaty, hotele i apartamenty tuż przy stoku. Komfortowy wypoczynek w Górach Orlickich – przez cały rok.",
+      "shortRecommendation": "Zieleniec Sport Arena to kierunek z oficjalnie komunikowaną infrastrukturą pod wyjazdy narciarskie: zakres tras, szkółkę, wypożyczalnię, gastronomię, noclegi.",
+      "fieldSources": {
+        "level": [
+          "https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe"
+        ],
+        "lifts": [
+          "https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe"
+        ],
+        "parking": [
+          "https://zieleniec.pl/wiecej/parking"
+        ],
+        "gastronomy": [
+          "https://zieleniec.pl/gastronomia"
+        ],
+        "skiSchool": [
+          "https://zieleniec.pl/zima/szkoly-narciarskie"
+        ],
+        "rental": [
+          "https://zieleniec.pl/zima/wypozyczalnie"
+        ],
+        "familyAttractions": [
+          "https://zieleniec.pl/zima/szkoly-narciarskie"
+        ],
+        "accommodationNearby": [
+          "https://zieleniec.pl/noclegi"
+        ],
+        "shortRecommendation": [
+          "https://zieleniec.pl/zima/trasy-zjazdowe-i-biegowe",
+          "https://zieleniec.pl/zima/szkoly-narciarskie",
+          "https://zieleniec.pl/zima/wypozyczalnie",
+          "https://zieleniec.pl/noclegi"
+        ]
+      },
+      "lastCheckedAt": "2026-04-10T12:35:28.120Z",
+      "lastUpdatedAt": "2026-04-10T12:35:28.120Z",
+      "sourceStatus": "active",
+      "notes": [],
+      "errorMessage": null
+    }
+  ]
+}

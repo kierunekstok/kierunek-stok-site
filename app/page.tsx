@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { PageShell } from "./components/page-shell";
+import { RecommendedResortsSection } from "./components/recommended-resorts-section";
 import { SectionHeading } from "./components/section-heading";
 import { SiteHeader } from "./components/site-header";
 import { SlopeSummaryCard } from "./components/slope-summary-card";
@@ -17,6 +19,7 @@ export default function HomePage() {
         lead="Przewodnik dla tych, ktorzy chca wejsc w swiat nart, odkrywac nowe stoki i czuc prawdziwy klimat gor."
         navLinks={[
           { href: "#o-projekcie", label: "O projekcie" },
+          { href: "#polecane-stoki", label: "Polecane" },
           { href: "/stoki", label: "Stoki" },
           { href: "#poczatki-na-nartach", label: "Poczatki" },
           { href: "#newsy-i-wydarzenia", label: "Newsy" },
@@ -26,9 +29,9 @@ export default function HomePage() {
         title="Kierunek: Stok"
         actions={
           <>
-            <a className="button button-primary" href="/stoki">
+            <Link className="button button-primary" href="/stoki">
               Zobacz baze stokow
-            </a>
+            </Link>
             <a className="button button-secondary" href="#poczatki-na-nartach">
               Poczatki na nartach
             </a>
@@ -81,6 +84,8 @@ export default function HomePage() {
           </div>
         </section>
 
+        <RecommendedResortsSection />
+
         <section className="section pillars-section">
           <SectionHeading
             tag="3 glowne filary"
@@ -98,9 +103,9 @@ export default function HomePage() {
               <a className="text-link" href="#przykladowe-stoki">
                 Przejdz do przykladowych opisow
               </a>
-              <a className="text-link" href="/stoki">
+              <Link className="text-link" href="/stoki">
                 Otworz listing stokow
-              </a>
+              </Link>
             </article>
 
             <article className="pillar-card" id="poczatki-na-nartach">
@@ -246,7 +251,7 @@ export default function HomePage() {
           <p className="footer-copy">Copyright {currentYear} Kierunek: Stok</p>
         </div>
         <div className="footer-links">
-          <a href="/stoki">Stoki</a>
+          <Link href="/stoki">Stoki</Link>
           <a href="#poczatki-na-nartach">Poczatki</a>
           <a href="#newsy-i-wydarzenia">Newsy</a>
           <a href="https://instagram.com/" target="_blank" rel="noreferrer">
