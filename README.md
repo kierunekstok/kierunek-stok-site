@@ -1,13 +1,20 @@
 # kierunek-stok-site
 
-Statyczna strona startowa marki `Kierunek: Stok`, przygotowana do hostowania na GitHub i wdrozenia na Vercel.
+Starter Next.js dla marki `Kierunek: Stok`, przygotowany pod dalsza rozbudowe portalu i wdrozenie na Vercel.
 
 ## Struktura projektu
 
-- `index.html` - strona glowna z hero, filarami tresci, przykladowymi opisami stokow, poradnikami i newsami
-- `style.css` - layout, responsywnosc, typografia, kolory i efekty hover
-- `script.js` - minimalny JavaScript gotowy do dalszej rozbudowy
+- `app/layout.tsx` - globalny layout, fonty i metadata
+- `app/page.tsx` - strona glowna marki
+- `app/stoki/[slug]/page.tsx` - pierwszy dynamiczny szablon podstrony stoku
+- `app/lib/content.ts` - wspolne dane startowe dla home i podstron
+- `app/globals.css` - globalne style interfejsu
+- `app/robots.ts` i `app/sitemap.ts` - generowane pliki SEO
+- `public/favicon.svg` i `public/og-image.svg` - assety marki dla przegladarki i social preview
+- `vercel.json` - podstawowa konfiguracja wdrozenia i naglowkow dla Vercel
 - `README.md` - instrukcja lokalnego uruchomienia i publikacji
+
+Pliki `index.html`, `style.css`, `script.js`, `robots.txt`, `sitemap.xml`, `favicon.svg` i `og-image.svg` zostaly zostawione jako poprzednia wersja statyczna i material referencyjny do dalszej migracji.
 
 ## Sugestia przyszlych slugow
 
@@ -20,19 +27,14 @@ Statyczna strona startowa marki `Kierunek: Stok`, przygotowana do hostowania na 
 
 ## Lokalnie
 
-Najprosciej:
+Po instalacji zaleznosci:
 
 ```bash
-open index.html
+npm install
+npm run dev
 ```
 
-Albo przez prosty serwer statyczny:
-
-```bash
-python3 -m http.server 8000
-```
-
-Nastepnie otworz `http://localhost:8000`.
+Nastepnie otworz `http://localhost:3000`.
 
 ## GitHub
 
@@ -54,7 +56,11 @@ git push -u origin main
 1. Zaloguj sie do Vercel.
 2. Kliknij `Add New...` -> `Project`.
 3. Wybierz repo `kierunek-stok-site`.
-4. Framework ustaw jako `Other` albo pozostaw autodetekcje.
+4. Framework ustaw jako `Next.js` albo pozostaw autodetekcje.
 5. Deploy.
 
-Poniewaz to projekt statyczny, nie wymaga dodatkowej konfiguracji builda.
+Repo ma juz dodane:
+
+- `vercel.json` z podstawowymi naglowkami bezpieczenstwa i cache dla assetow
+- metadata, Open Graph i Twitter w `app/layout.tsx`
+- routing `app/stoki/[slug]` jako baze pod rozwoj podstron SEO

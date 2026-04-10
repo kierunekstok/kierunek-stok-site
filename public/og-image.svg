@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Kierunek: Stok">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2740" />
+      <stop offset="60%" stop-color="#173956" />
+      <stop offset="100%" stop-color="#214d71" />
+    </linearGradient>
+    <linearGradient id="snow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eff6fb" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#dcecf8" stop-opacity="0.82" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="955" cy="130" r="46" fill="#dcecf8" fill-opacity="0.92" />
+  <path d="M0 488c95-48 171-76 249-60 69 14 110 46 170 42 68-4 97-53 167-60 84-8 122 46 193 51 63 4 99-31 167-51 73-21 151-18 254 34V630H0Z" fill="#11304c" fill-opacity="0.9" />
+  <path d="M0 533c102-27 162-55 247-49 92 7 132 54 211 48 85-7 113-70 207-79 104-10 147 56 241 63 86 7 139-33 294-35V630H0Z" fill="url(#snow)" />
+  <text x="90" y="186" fill="#b8d7ee" font-family="Barlow Condensed, Arial, sans-serif" font-size="38" letter-spacing="8">PRZEWODNIK O NARTACH, STOKACH I ZIMOWYM KLIMACIE</text>
+  <text x="90" y="325" fill="#f4f7fa" font-family="Barlow Condensed, Arial, sans-serif" font-size="128" font-weight="700">Kierunek:</text>
+  <text x="90" y="438" fill="#f4f7fa" font-family="Barlow Condensed, Arial, sans-serif" font-size="128" font-weight="700">Stok</text>
+  <text x="92" y="514" fill="#dcecf8" font-family="Manrope, Arial, sans-serif" font-size="40">Opisy stokow, poradniki dla poczatkujacych i baza pod portal contentowy.</text>
+</svg>
